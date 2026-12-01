@@ -13,16 +13,16 @@
    "end": "2026-09-20"
   },
   {
-   "name": "LEC 2026 LoL Classic Showmatch",
-   "page": "LEC/2026 Season/Summer Season/Classic Showmatch",
-   "start": "2026-07-24",
-   "end": "2026-07-24"
-  },
-  {
    "name": "LEC 2026 Summer",
    "page": "LEC/2026 Season/Summer Season",
    "start": "2026-07-24",
    "end": "2026-08-30"
+  },
+  {
+   "name": "LEC 2026 LoL Classic Showmatch",
+   "page": "LEC/2026 Season/Summer Season/Classic Showmatch",
+   "start": "2026-07-24",
+   "end": "2026-07-24"
   },
   {
    "name": "LEC 2026 Spring Playoffs",
