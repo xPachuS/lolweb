@@ -13,16 +13,16 @@
    "end": "2026-09-20"
   },
   {
-   "name": "LEC 2026 Summer",
-   "page": "LEC/2026 Season/Summer Season",
-   "start": "2026-07-24",
-   "end": "2026-08-30"
-  },
-  {
    "name": "LEC 2026 LoL Classic Showmatch",
    "page": "LEC/2026 Season/Summer Season/Classic Showmatch",
    "start": "2026-07-24",
    "end": "2026-07-24"
+  },
+  {
+   "name": "LEC 2026 Summer",
+   "page": "LEC/2026 Season/Summer Season",
+   "start": "2026-07-24",
+   "end": "2026-08-30"
   },
   {
    "name": "LEC 2026 Spring Playoffs",
@@ -85,20 +85,8 @@
    "end": "2025-02-03"
   },
   {
-   "name": "LEC 2027 Winter Playoffs",
-   "page": "LEC/2027 Season/Winter Playoffs",
-   "start": null,
-   "end": null
-  },
-  {
-   "name": "LEC 2027 Summer Playoffs",
-   "page": "LEC/2027 Season/Summer Playoffs",
-   "start": null,
-   "end": null
-  },
-  {
-   "name": "LEC 2027 Summer",
-   "page": "LEC/2027 Season/Summer Season",
+   "name": "LEC 2027 Spring",
+   "page": "LEC/2027 Season/Spring Season",
    "start": null,
    "end": null
   },
@@ -109,8 +97,20 @@
    "end": null
   },
   {
-   "name": "LEC 2027 Spring",
-   "page": "LEC/2027 Season/Spring Season",
+   "name": "LEC 2027 Summer",
+   "page": "LEC/2027 Season/Summer Season",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LEC 2027 Summer Playoffs",
+   "page": "LEC/2027 Season/Summer Playoffs",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LEC 2027 Winter Playoffs",
+   "page": "LEC/2027 Season/Winter Playoffs",
    "start": null,
    "end": null
   }
