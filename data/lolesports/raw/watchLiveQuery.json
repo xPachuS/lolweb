@@ -6,818 +6,8 @@
    "events": [
     {
      "__typename": "EventMatch",
-     "blockName": "Play-ins",
-     "id": "115660588583171794",
-     "league": {
-      "__typename": "League",
-      "displayPriority": {
-       "__typename": "Priority",
-       "position": 0,
-       "status": "force_selected"
-      },
-      "id": "98767975604431411",
-      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-      "name": "Mundial",
-      "region": "INTERNACIONAL",
-      "slug": "worlds"
-     },
-     "match": {
-      "__typename": "Match",
-      "games": [
-       {
-        "__typename": "Game",
-        "id": "115660588583171795",
-        "number": 1,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "98767991877340524",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "115660588583171796",
-        "number": 2,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "98767991877340524",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "115660588583171797",
-        "number": 3,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "98767991877340524",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649500204440",
-        "number": 4,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "98767991877340524",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649500204441",
-        "number": 5,
-        "state": "unneeded",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "98767991877340524",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       }
-      ],
-      "id": "115660588583171794",
-      "matchTeams": [
-       {
-        "__typename": "MatchTeam",
-        "code": "FUR",
-        "id": "115660588583171794:100205576309502431",
-        "image": "http://static.lolesports.com/teams/FURIA---black.png",
-        "name": "FURIA",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 2,
-         "wins": 1
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 3,
-         "outcome": "win"
-        }
-       },
-       {
-        "__typename": "MatchTeam",
-        "code": "C9",
-        "id": "115660588583171794:98767991877340524",
-        "image": "http://static.lolesports.com/teams/1736924120254_C9Kia_IconBlue_Transparent_2000x2000.png",
-        "name": "Cloud9 Kia",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 2,
-         "wins": 0
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 1,
-         "outcome": "loss"
-        }
-       }
-      ],
-      "strategy": {
-       "__typename": "MatchStrategy",
-       "count": 5,
-       "type": "bestOf"
-      }
-     },
-     "startTime": "2026-10-16T23:00:00Z",
-     "streams": [],
-     "tournament": {
-      "__typename": "Tournament",
-      "id": "115660540725177488"
-     },
-     "type": "match"
-    },
-    {
-     "__typename": "EventMatch",
-     "blockName": "Final",
-     "id": "117133830110912129",
-     "league": {
-      "__typename": "League",
-      "displayPriority": {
-       "__typename": "Priority",
-       "position": 0,
-       "status": "not_selected"
-      },
-      "id": "117126995932274206",
-      "image": "http://static.lolesports.com/leagues/1788253732774_94x-81.png",
-      "name": "DCGI",
-      "region": "INTERNACIONAL",
-      "slug": "demacia_cup"
-     },
-     "match": {
-      "__typename": "Match",
-      "games": [
-       {
-        "__typename": "Game",
-        "id": "117133830110912130",
-        "number": 1,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "98767991887166787",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100725845022060229",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117133830110912131",
-        "number": 2,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100725845022060229",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "98767991887166787",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117133830110912132",
-        "number": 3,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "98767991887166787",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100725845022060229",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117133830110912133",
-        "number": 4,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100725845022060229",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "98767991887166787",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117133830110912134",
-        "number": 5,
-        "state": "unneeded",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "98767991887166787",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100725845022060229",
-          "side": "red"
-         }
-        ]
-       }
-      ],
-      "id": "117133830110912129",
-      "matchTeams": [
-       {
-        "__typename": "MatchTeam",
-        "code": "WE",
-        "id": "117133830110912129:98767991887166787",
-        "image": "http://static.lolesports.com/teams/1634763008788_220px-Team_WE_logo.png",
-        "name": "Xi'an Team WE",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 1,
-         "wins": 2
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 1,
-         "outcome": "loss"
-        }
-       },
-       {
-        "__typename": "MatchTeam",
-        "code": "BFX",
-        "id": "117133830110912129:100725845022060229",
-        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
-        "name": "BNK FEARX",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 0,
-         "wins": 3
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 3,
-         "outcome": "win"
-        }
-       }
-      ],
-      "strategy": {
-       "__typename": "MatchStrategy",
-       "count": 5,
-       "type": "bestOf"
-      }
-     },
-     "startTime": "2026-10-17T09:00:00Z",
-     "streams": [],
-     "tournament": {
-      "__typename": "Tournament",
-      "id": "117133773242499009"
-     },
-     "type": "match"
-    },
-    {
-     "__typename": "EventMatch",
-     "blockName": "Play-ins",
-     "id": "115660588583171798",
-     "league": {
-      "__typename": "League",
-      "displayPriority": {
-       "__typename": "Priority",
-       "position": 0,
-       "status": "force_selected"
-      },
-      "id": "98767975604431411",
-      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-      "name": "Mundial",
-      "region": "INTERNACIONAL",
-      "slug": "worlds"
-     },
-     "match": {
-      "__typename": "Match",
-      "games": [
-       {
-        "__typename": "Game",
-        "id": "115660588583171799",
-        "number": 1,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "115660588583171800",
-        "number": 2,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "115660588583171801",
-        "number": 3,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649500204442",
-        "number": 4,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649500204443",
-        "number": 5,
-        "state": "unneeded",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "100205576309502431",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "red"
-         }
-        ]
-       }
-      ],
-      "id": "115660588583171798",
-      "matchTeams": [
-       {
-        "__typename": "MatchTeam",
-        "code": "MVK",
-        "id": "115660588583171798:107251245690956393",
-        "image": "http://static.lolesports.com/teams/1767089709161_White_Logo.png",
-        "name": "MVK Esports",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 2,
-         "wins": 2
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 3,
-         "outcome": "win"
-        }
-       },
-       {
-        "__typename": "MatchTeam",
-        "code": "FUR",
-        "id": "115660588583171798:100205576309502431",
-        "image": "http://static.lolesports.com/teams/FURIA---black.png",
-        "name": "FURIA",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 2,
-         "wins": 1
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 1,
-         "outcome": "loss"
-        }
-       }
-      ],
-      "strategy": {
-       "__typename": "MatchStrategy",
-       "count": 5,
-       "type": "bestOf"
-      }
-     },
-     "startTime": "2026-10-17T18:00:00Z",
-     "streams": [],
-     "tournament": {
-      "__typename": "Tournament",
-      "id": "115660540725177488"
-     },
-     "type": "match"
-    },
-    {
-     "__typename": "EventMatch",
-     "blockName": "Play-ins",
-     "id": "116299649498303884",
-     "league": {
-      "__typename": "League",
-      "displayPriority": {
-       "__typename": "Priority",
-       "position": 0,
-       "status": "force_selected"
-      },
-      "id": "98767975604431411",
-      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
-      "name": "Mundial",
-      "region": "INTERNACIONAL",
-      "slug": "worlds"
-     },
-     "match": {
-      "__typename": "Match",
-      "games": [
-       {
-        "__typename": "Game",
-        "id": "116299649498303885",
-        "number": 1,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "111692118851466302",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649498303886",
-        "number": 2,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "111692118851466302",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649498303887",
-        "number": 3,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "111692118851466302",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649498303888",
-        "number": 4,
-        "state": "unneeded",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "111692118851466302",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "116299649498303889",
-        "number": 5,
-        "state": "unneeded",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "107251245690956393",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "111692118851466302",
-          "side": "red"
-         }
-        ]
-       }
-      ],
-      "id": "116299649498303884",
-      "matchTeams": [
-       {
-        "__typename": "MatchTeam",
-        "code": "KC",
-        "id": "116299649498303884:111692118851466302",
-        "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
-        "name": "Karmine Corp",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 0,
-         "wins": 3
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 3,
-         "outcome": "win"
-        }
-       },
-       {
-        "__typename": "MatchTeam",
-        "code": "MVK",
-        "id": "116299649498303884:107251245690956393",
-        "image": "http://static.lolesports.com/teams/1767089709161_White_Logo.png",
-        "name": "MVK Esports",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 2,
-         "wins": 2
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 0,
-         "outcome": "loss"
-        }
-       }
-      ],
-      "strategy": {
-       "__typename": "MatchStrategy",
-       "count": 5,
-       "type": "bestOf"
-      }
-     },
-     "startTime": "2026-10-18T18:00:00Z",
-     "streams": [],
-     "tournament": {
-      "__typename": "Tournament",
-      "id": "115660540725177488"
-     },
-     "type": "match"
-    },
-    {
-     "__typename": "EventMatch",
-     "blockName": "Final",
-     "id": "117173205319911441",
-     "league": {
-      "__typename": "League",
-      "displayPriority": {
-       "__typename": "Priority",
-       "position": 1,
-       "status": "selected"
-      },
-      "id": "100695891328981122",
-      "image": "http://static.lolesports.com/leagues/1669375535108_EM_Icon_Green1.png",
-      "name": "EMEA Masters",
-      "region": "EMEA",
-      "slug": "emea_masters"
-     },
-     "match": {
-      "__typename": "Match",
-      "games": [
-       {
-        "__typename": "Game",
-        "id": "117173205319911442",
-        "number": 1,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "105515345386578249",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "103935468920814040",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117173205319911443",
-        "number": 2,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "103935468920814040",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "105515345386578249",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117173205319911444",
-        "number": 3,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "105515345386578249",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "103935468920814040",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117173205319911445",
-        "number": 4,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "103935468920814040",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "105515345386578249",
-          "side": "red"
-         }
-        ]
-       },
-       {
-        "__typename": "Game",
-        "id": "117173205319911446",
-        "number": 5,
-        "state": "completed",
-        "teams": [
-         {
-          "__typename": "Team",
-          "id": "105515345386578249",
-          "side": "blue"
-         },
-         {
-          "__typename": "Team",
-          "id": "103935468920814040",
-          "side": "red"
-         }
-        ]
-       }
-      ],
-      "id": "117173205319911441",
-      "matchTeams": [
-       {
-        "__typename": "MatchTeam",
-        "code": "SLY",
-        "id": "117173205319911441:105515345386578249",
-        "image": "http://static.lolesports.com/teams/LFL-SLY-logo.png",
-        "name": "Solary",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 1,
-         "wins": 4
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 2,
-         "outcome": "loss"
-        }
-       },
-       {
-        "__typename": "MatchTeam",
-        "code": "GL",
-        "id": "117173205319911441:103935468920814040",
-        "image": "http://static.lolesports.com/teams/1734090136444_WHITE_GALIONS_LOGO.png",
-        "name": "Galions",
-        "record": {
-         "__typename": "TeamRecord",
-         "losses": 0,
-         "wins": 5
-        },
-        "result": {
-         "__typename": "TeamResult",
-         "gameWins": 3,
-         "outcome": "win"
-        }
-       }
-      ],
-      "strategy": {
-       "__typename": "MatchStrategy",
-       "count": 5,
-       "type": "bestOf"
-      }
-     },
-     "startTime": "2026-10-22T12:00:00Z",
-     "streams": [],
-     "tournament": {
-      "__typename": "Tournament",
-      "id": "117171782811211421"
-     },
-     "type": "match"
-    },
-    {
-     "__typename": "EventMatch",
      "blockName": "Swiss",
-     "id": "115660540726095005",
+     "id": "115660540726095049",
      "league": {
       "__typename": "League",
       "displayPriority": {
@@ -836,31 +26,31 @@
       "games": [
        {
         "__typename": "Game",
-        "id": "115660540726095006",
+        "id": "115660540726095050",
         "number": 1,
         "state": "completed",
         "teams": [
          {
           "__typename": "Team",
-          "id": "99566404848691211",
+          "id": "98767991853197861",
           "side": "blue"
          },
          {
           "__typename": "Team",
-          "id": "100205573495116443",
+          "id": "107700199633958891",
           "side": "red"
          }
         ]
        }
       ],
-      "id": "115660540726095005",
+      "id": "115660540726095049",
       "matchTeams": [
        {
         "__typename": "MatchTeam",
-        "code": "IG",
-        "id": "115660540726095005:99566404848691211",
-        "image": "http://static.lolesports.com/teams/1634762917340_300px-Invictus_Gaming_logo.png",
-        "name": "Invictus Gaming",
+        "code": "T1",
+        "id": "115660540726095049:98767991853197861",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "name": "T1",
         "record": {
          "__typename": "TeamRecord",
          "losses": 1,
@@ -868,25 +58,25 @@
         },
         "result": {
          "__typename": "TeamResult",
-         "gameWins": 0,
-         "outcome": "loss"
+         "gameWins": 1,
+         "outcome": "win"
         }
        },
        {
         "__typename": "MatchTeam",
-        "code": "GEN",
-        "id": "115660540726095005:100205573495116443",
-        "image": "http://static.lolesports.com/teams/1773829250929_GENGLOGO_GOLD.png",
-        "name": "Gen.G Esports",
+        "code": "CFO",
+        "id": "115660540726095049:107700199633958891",
+        "image": "http://static.lolesports.com/teams/1656307849320_CFO_Logo.png",
+        "name": "CTBC Flying Oyster",
         "record": {
          "__typename": "TeamRecord",
-         "losses": 0,
-         "wins": 3
+         "losses": 3,
+         "wins": 1
         },
         "result": {
          "__typename": "TeamResult",
-         "gameWins": 1,
-         "outcome": "win"
+         "gameWins": 0,
+         "outcome": "loss"
         }
        }
       ],
@@ -896,7 +86,601 @@
        "type": "bestOf"
       }
      },
-     "startTime": "2026-10-23T17:00:00Z",
+     "startTime": "2026-10-26T17:00:00Z",
+     "streams": [],
+     "tournament": {
+      "__typename": "Tournament",
+      "id": "115660540725177488"
+     },
+     "type": "match"
+    },
+    {
+     "__typename": "EventMatch",
+     "blockName": "Swiss",
+     "id": "115660540726095051",
+     "league": {
+      "__typename": "League",
+      "displayPriority": {
+       "__typename": "Priority",
+       "position": 0,
+       "status": "force_selected"
+      },
+      "id": "98767975604431411",
+      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
+      "name": "Mundial",
+      "region": "INTERNACIONAL",
+      "slug": "worlds"
+     },
+     "match": {
+      "__typename": "Match",
+      "games": [
+       {
+        "__typename": "Game",
+        "id": "115660540726095052",
+        "number": 1,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "99566404853854212",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "111692118851466302",
+          "side": "red"
+         }
+        ]
+       }
+      ],
+      "id": "115660540726095051",
+      "matchTeams": [
+       {
+        "__typename": "MatchTeam",
+        "code": "BLG",
+        "id": "115660540726095051:99566404853854212",
+        "image": "http://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png",
+        "name": "BILIBILI GAMING",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 2,
+         "wins": 3
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 1,
+         "outcome": "win"
+        }
+       },
+       {
+        "__typename": "MatchTeam",
+        "code": "KC",
+        "id": "115660540726095051:111692118851466302",
+        "image": "http://static.lolesports.com/teams/1704714951336_KC.png",
+        "name": "Karmine Corp",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 2,
+         "wins": 3
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 0,
+         "outcome": "loss"
+        }
+       }
+      ],
+      "strategy": {
+       "__typename": "MatchStrategy",
+       "count": 1,
+       "type": "bestOf"
+      }
+     },
+     "startTime": "2026-10-26T18:00:00Z",
+     "streams": [],
+     "tournament": {
+      "__typename": "Tournament",
+      "id": "115660540725177488"
+     },
+     "type": "match"
+    },
+    {
+     "__typename": "EventMatch",
+     "blockName": "Swiss",
+     "id": "115660540726095053",
+     "league": {
+      "__typename": "League",
+      "displayPriority": {
+       "__typename": "Priority",
+       "position": 0,
+       "status": "force_selected"
+      },
+      "id": "98767975604431411",
+      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
+      "name": "Mundial",
+      "region": "INTERNACIONAL",
+      "slug": "worlds"
+     },
+     "match": {
+      "__typename": "Match",
+      "games": [
+       {
+        "__typename": "Game",
+        "id": "115660540726095054",
+        "number": 1,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "113661839307879869",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "109480204628225868",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095055",
+        "number": 2,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "113661839307879869",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "109480204628225868",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095056",
+        "number": 3,
+        "state": "unneeded",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "109480204628225868",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "113661839307879869",
+          "side": "red"
+         }
+        ]
+       }
+      ],
+      "id": "115660540726095053",
+      "matchTeams": [
+       {
+        "__typename": "MatchTeam",
+        "code": "TSW",
+        "id": "115660540726095053:113661839307879869",
+        "image": "http://static.lolesports.com/teams/1774598000328_White_EyeText_600p.png",
+        "name": "Team Secret Whales",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 3,
+         "wins": 0
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 0,
+         "outcome": "loss"
+        }
+       },
+       {
+        "__typename": "MatchTeam",
+        "code": "LOS",
+        "id": "115660540726095053:109480204628225868",
+        "image": "http://static.lolesports.com/teams/1784013312149_LOS-OLaranja.png",
+        "name": "LOS",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 3,
+         "wins": 2
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 2,
+         "outcome": "win"
+        }
+       }
+      ],
+      "strategy": {
+       "__typename": "MatchStrategy",
+       "count": 3,
+       "type": "bestOf"
+      }
+     },
+     "startTime": "2026-10-26T19:00:00Z",
+     "streams": [],
+     "tournament": {
+      "__typename": "Tournament",
+      "id": "115660540725177488"
+     },
+     "type": "match"
+    },
+    {
+     "__typename": "EventMatch",
+     "blockName": "Swiss",
+     "id": "115660540726095057",
+     "league": {
+      "__typename": "League",
+      "displayPriority": {
+       "__typename": "Priority",
+       "position": 0,
+       "status": "force_selected"
+      },
+      "id": "98767975604431411",
+      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
+      "name": "Mundial",
+      "region": "INTERNACIONAL",
+      "slug": "worlds"
+     },
+     "match": {
+      "__typename": "Match",
+      "games": [
+       {
+        "__typename": "Game",
+        "id": "115660540726095058",
+        "number": 1,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "99566404856367466",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "98926509885559666",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095059",
+        "number": 2,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "98926509885559666",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "99566404856367466",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095060",
+        "number": 3,
+        "state": "unneeded",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "98926509885559666",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "99566404856367466",
+          "side": "red"
+         }
+        ]
+       }
+      ],
+      "id": "115660540726095057",
+      "matchTeams": [
+       {
+        "__typename": "MatchTeam",
+        "code": "AL",
+        "id": "115660540726095057:99566404856367466",
+        "image": "http://static.lolesports.com/teams/1641199582689_.png",
+        "name": "Anyone's Legend",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 3,
+         "wins": 0
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 0,
+         "outcome": "loss"
+        }
+       },
+       {
+        "__typename": "MatchTeam",
+        "code": "TLAW",
+        "id": "115660540726095057:98926509885559666",
+        "image": "http://static.lolesports.com/teams/1769357207762_TLAlienware_Minimal_Bug-White.png",
+        "name": "Team Liquid Alienware",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 3,
+         "wins": 1
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 2,
+         "outcome": "win"
+        }
+       }
+      ],
+      "strategy": {
+       "__typename": "MatchStrategy",
+       "count": 3,
+       "type": "bestOf"
+      }
+     },
+     "startTime": "2026-10-26T22:00:00Z",
+     "streams": [],
+     "tournament": {
+      "__typename": "Tournament",
+      "id": "115660540725177488"
+     },
+     "type": "match"
+    },
+    {
+     "__typename": "EventMatch",
+     "blockName": "Swiss",
+     "id": "115660540726095061",
+     "league": {
+      "__typename": "League",
+      "displayPriority": {
+       "__typename": "Priority",
+       "position": 0,
+       "status": "force_selected"
+      },
+      "id": "98767975604431411",
+      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
+      "name": "Mundial",
+      "region": "INTERNACIONAL",
+      "slug": "worlds"
+     },
+     "match": {
+      "__typename": "Match",
+      "games": [
+       {
+        "__typename": "Game",
+        "id": "115660540726095062",
+        "number": 1,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "98767991853197861",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "103461966965149786",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095063",
+        "number": 2,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "98767991853197861",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "103461966965149786",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095064",
+        "number": 3,
+        "state": "unneeded",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "98767991853197861",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "103461966965149786",
+          "side": "red"
+         }
+        ]
+       }
+      ],
+      "id": "115660540726095061",
+      "matchTeams": [
+       {
+        "__typename": "MatchTeam",
+        "code": "T1",
+        "id": "115660540726095061:98767991853197861",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "name": "T1",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 1,
+         "wins": 3
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 2,
+         "outcome": "win"
+        }
+       },
+       {
+        "__typename": "MatchTeam",
+        "code": "MKOI",
+        "id": "115660540726095061:103461966965149786",
+        "image": "http://static.lolesports.com/teams/1734012609283_MKOI_FullColor_Blue.png",
+        "name": "Movistar KOI",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 3,
+         "wins": 2
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 0,
+         "outcome": "loss"
+        }
+       }
+      ],
+      "strategy": {
+       "__typename": "MatchStrategy",
+       "count": 3,
+       "type": "bestOf"
+      }
+     },
+     "startTime": "2026-10-28T20:00:00Z",
+     "streams": [],
+     "tournament": {
+      "__typename": "Tournament",
+      "id": "115660540725177488"
+     },
+     "type": "match"
+    },
+    {
+     "__typename": "EventMatch",
+     "blockName": "Swiss",
+     "id": "115660540726095065",
+     "league": {
+      "__typename": "League",
+      "displayPriority": {
+       "__typename": "Priority",
+       "position": 0,
+       "status": "force_selected"
+      },
+      "id": "98767975604431411",
+      "image": "http://static.lolesports.com/leagues/1592594612171_WorldsDarkBG.png",
+      "name": "Mundial",
+      "region": "INTERNACIONAL",
+      "slug": "worlds"
+     },
+     "match": {
+      "__typename": "Match",
+      "games": [
+       {
+        "__typename": "Game",
+        "id": "115660540726095066",
+        "number": 1,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "99566405941863385",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "99566404848691211",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095067",
+        "number": 2,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "99566404848691211",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "99566405941863385",
+          "side": "red"
+         }
+        ]
+       },
+       {
+        "__typename": "Game",
+        "id": "115660540726095068",
+        "number": 3,
+        "state": "completed",
+        "teams": [
+         {
+          "__typename": "Team",
+          "id": "99566405941863385",
+          "side": "blue"
+         },
+         {
+          "__typename": "Team",
+          "id": "99566404848691211",
+          "side": "red"
+         }
+        ]
+       }
+      ],
+      "id": "115660540726095065",
+      "matchTeams": [
+       {
+        "__typename": "MatchTeam",
+        "code": "LYON",
+        "id": "115660540726095065:99566405941863385",
+        "image": "http://static.lolesports.com/teams/1743717443673_isotypelyon-03.png",
+        "name": "LYON",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 2,
+         "wins": 3
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 1,
+         "outcome": "loss"
+        }
+       },
+       {
+        "__typename": "MatchTeam",
+        "code": "IG",
+        "id": "115660540726095065:99566404848691211",
+        "image": "http://static.lolesports.com/teams/1634762917340_300px-Invictus_Gaming_logo.png",
+        "name": "Invictus Gaming",
+        "record": {
+         "__typename": "TeamRecord",
+         "losses": 1,
+         "wins": 3
+        },
+        "result": {
+         "__typename": "TeamResult",
+         "gameWins": 2,
+         "outcome": "win"
+        }
+       }
+      ],
+      "strategy": {
+       "__typename": "MatchStrategy",
+       "count": 3,
+       "type": "bestOf"
+      }
+     },
+     "startTime": "2026-10-28T23:00:00Z",
      "streams": [],
      "tournament": {
       "__typename": "Tournament",

@@ -1,6 +1,12 @@
 {
  "tournaments": [
   {
+   "name": "CBLOL Cup 2027",
+   "page": "CBLOL/2027 Season/Cup",
+   "start": "2027-01-23",
+   "end": null
+  },
+  {
    "name": "CBLOL 2026 Split 2 Finals Showmatch",
    "page": "CBLOL/2026 Season/Split 2 Playoffs/Showmatch",
    "start": "2026-10-10",
@@ -1595,6 +1601,7 @@
     "MatchId": "CBLOL/2026 Season/Split 2 Playoffs/Showmatch_Day 1_1",
     "Date__precision": "0"
    }
-  ]
+  ],
+  "CBLOL/2027 Season/Cup": []
  }
 }
