@@ -119,10 +119,10 @@
   "image": "http://static.lolesports.com/leagues/1649884876085_LPLOL_2021_ISO_G-c389e9ae85c243e4f76a8028bbd9ca1609c2d12bc47c3709a9250d1b3ca43f58.png",
   "id": "105266101075764040"
  },
- "nlc": {
-  "name": "NLC",
-  "image": "http://static.lolesports.com/leagues/1778584186679_nlc_monogram_gold.png",
-  "id": "105266098308571975"
+ "solstice_league": {
+  "name": "Solstice League",
+  "image": "http://static.lolesports.com/leagues/1796322068526_SolsticeLeagueLogoWhite1.png",
+  "id": "117723763662804343"
  },
  "lit": {
   "name": "LoL Italian Tournament",
@@ -194,6 +194,11 @@
   "image": "http://static.lolesports.com/leagues/1677578094811_VCS_SYMBOL_TITANIUM_RGB.png",
   "id": "107213827295848783"
  },
+ "nlc": {
+  "name": "NLC",
+  "image": "http://static.lolesports.com/leagues/1778584186679_nlc_monogram_gold.png",
+  "id": "105266098308571975"
+ },
  "lcl": {
   "name": "LCL",
   "image": "http://static.lolesports.com/leagues/1593016885758_LCL-01-FullonDark.png",
@@ -229,11 +234,6 @@
   "image": "http://static.lolesports.com/leagues/1786093799714_LOGOSantoDomingo26-021.png",
   "id": "117047308800576646"
  },
- "fls": {
-  "name": "FLS",
-  "image": "http://static.lolesports.com/leagues/1784549419927_Icon_BURST1.png",
-  "id": "116952231246253880"
- },
  "asian_games": {
   "name": "Asian Games",
   "image": "http://static.lolesports.com/leagues/1790001420419_asia.png",
@@ -253,5 +253,10 @@
   "name": "LCP P&R",
   "image": "http://static.lolesports.com/leagues/1791280620794_image1.png",
   "id": "117393366911740182"
+ },
+ "fls": {
+  "name": "FLS",
+  "image": "http://static.lolesports.com/leagues/1784549419927_Icon_BURST1.png",
+  "id": "116952231246253880"
  }
 }
