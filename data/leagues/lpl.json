@@ -101,6 +101,30 @@
    "page": "LPL/2025 Season/Split 1",
    "start": "2025-01-12",
    "end": "2025-02-16"
+  },
+  {
+   "name": "LPL 2027 League Cup",
+   "page": "LPL/2027 Season/League Cup",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LPL 2027 Spring Placements",
+   "page": "LPL/2027 Season/Spring Placements",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LPL 2027 Spring Playoffs",
+   "page": "LPL/2027 Season/Spring Playoffs",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LPL 2027 Spring",
+   "page": "LPL/2027 Season/Spring Season",
+   "start": null,
+   "end": null
   }
  ],
  "matches": {
@@ -6977,6 +7001,10 @@
     "BestOf": "5",
     "Date__precision": "0"
    }
-  ]
+  ],
+  "LPL/2027 Season/League Cup": [],
+  "LPL/2027 Season/Spring Placements": [],
+  "LPL/2027 Season/Spring Playoffs": [],
+  "LPL/2027 Season/Spring Season": []
  }
 }
