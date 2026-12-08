@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T09:09:45Z",
+ "checked": "2026-12-08T11:15:23Z",
  "source": "graphql",
  "calls": [
   {
@@ -23,7 +23,7 @@
    "ok": true
   }
  ],
- "counts_escudos": 123,
+ "counts_escudos": 124,
  "counts": {
   "directo": 0,
   "calendario": 100,
