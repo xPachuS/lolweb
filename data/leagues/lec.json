@@ -4635,6 +4635,58 @@
     "BestOf": "3",
     "MatchId": "LEC/2027 Season/Winter Season_Week 4_11",
     "Date__precision": "0"
+   },
+   {
+    "Team1": "G2 Esports",
+    "Team2": "Natus Vincere",
+    "Winner": "",
+    "Score1": "",
+    "Score2": "",
+    "Date": "2027-02-20 16:00:00",
+    "Page": "LEC/2027 Season/Winter Season",
+    "Tab": "Week 5",
+    "BestOf": "3",
+    "MatchId": "LEC/2027 Season/Winter Season_Week 5_1",
+    "Date__precision": "0"
+   },
+   {
+    "Team1": "Team Vitality",
+    "Team2": "Karmine Corp",
+    "Winner": "",
+    "Score1": "",
+    "Score2": "",
+    "Date": "2027-02-20 18:15:00",
+    "Page": "LEC/2027 Season/Winter Season",
+    "Tab": "Week 5",
+    "BestOf": "3",
+    "MatchId": "LEC/2027 Season/Winter Season_Week 5_2",
+    "Date__precision": "0"
+   },
+   {
+    "Team1": "Natus Vincere",
+    "Team2": "Team Vitality",
+    "Winner": "",
+    "Score1": "",
+    "Score2": "",
+    "Date": "2027-02-21 16:00:00",
+    "Page": "LEC/2027 Season/Winter Season",
+    "Tab": "Week 5",
+    "BestOf": "3",
+    "MatchId": "LEC/2027 Season/Winter Season_Week 5_3",
+    "Date__precision": "0"
+   },
+   {
+    "Team1": "Karmine Corp",
+    "Team2": "G2 Esports",
+    "Winner": "",
+    "Score1": "",
+    "Score2": "",
+    "Date": "2027-02-21 18:15:00",
+    "Page": "LEC/2027 Season/Winter Season",
+    "Tab": "Week 5",
+    "BestOf": "3",
+    "MatchId": "LEC/2027 Season/Winter Season_Week 5_4",
+    "Date__precision": "0"
    }
   ],
   "LEC/2027 Season/Winter Playoffs": [],
