@@ -1,6 +1,12 @@
 {
  "tournaments": [
   {
+   "name": "LCS 2027 Lock-In",
+   "page": "LCS/2027 Season/Lock-In",
+   "start": "2027-01-23",
+   "end": "2027-03-14"
+  },
+  {
    "name": "LCS 2027 Promotion",
    "page": "LCS/2027 Season/Promotion",
    "start": "2026-10-05",
@@ -1320,6 +1326,7 @@
     "BestOf": "5",
     "Date__precision": "0"
    }
-  ]
+  ],
+  "LCS/2027 Season/Lock-In": []
  }
 }
