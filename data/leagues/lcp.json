@@ -1,6 +1,30 @@
 {
  "tournaments": [
   {
+   "name": "LCP 2027 Split 3 Playoffs",
+   "page": "LCP/2027 Season/Split 3 Playoffs",
+   "start": "2027-09-17",
+   "end": "2027-09-26"
+  },
+  {
+   "name": "LCP 2027 Split 2 Playoffs",
+   "page": "LCP/2027 Season/Split 2 Playoffs",
+   "start": "2027-05-28",
+   "end": "2027-06-06"
+  },
+  {
+   "name": "LCP 2027 Split 1 Playoffs",
+   "page": "LCP/2027 Season/Split 1 Playoffs",
+   "start": "2027-03-05",
+   "end": "2027-03-14"
+  },
+  {
+   "name": "LCP 2027 Split 1 Play-In",
+   "page": "LCP/2027 Season/Split 1 Play-In",
+   "start": "2027-02-19",
+   "end": "2027-02-21"
+  },
+  {
    "name": "LCP 2027 Promotion",
    "page": "LCP/2027 Season/Promotion",
    "start": "2026-11-10",
@@ -2706,6 +2730,10 @@
     "BestOf": "3",
     "Date__precision": "0"
    }
-  ]
+  ],
+  "LCP/2027 Season/Split 3 Playoffs": [],
+  "LCP/2027 Season/Split 2 Playoffs": [],
+  "LCP/2027 Season/Split 1 Playoffs": [],
+  "LCP/2027 Season/Split 1 Play-In": []
  }
 }
