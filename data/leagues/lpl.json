@@ -103,12 +103,6 @@
    "end": "2025-02-16"
   },
   {
-   "name": "LPL 2027 League Cup",
-   "page": "LPL/2027 Season/League Cup",
-   "start": null,
-   "end": null
-  },
-  {
    "name": "LPL 2027 Spring",
    "page": "LPL/2027 Season/Spring Season",
    "start": null,
@@ -123,6 +117,12 @@
   {
    "name": "LPL 2027 Spring Placements",
    "page": "LPL/2027 Season/Spring Placements",
+   "start": null,
+   "end": null
+  },
+  {
+   "name": "LPL 2027 League Cup",
+   "page": "LPL/2027 Season/League Cup",
    "start": null,
    "end": null
   }
