@@ -1599,6 +1599,17 @@ function pkHero(year, title, sub, extra = '') {
       ${sub ? `<p class="hero__sub">${sub}</p>` : ''}${extra}
     </div>`;
 }
+// El Pick'em se ha mudado a Uge's Room (ugeroom.com/lol), con las cuentas de la pandilla.
+// Aquí ya no se juega: un aviso con el enlace. (El panel de admin sigue, por si hace falta una copia.)
+function viewPickemMudado() {
+  return `<div class="hero hero--small">
+      <div class="hero__label">Pick'em</div>
+      <h1 class="hero__title">🎯 El Pick'em se ha mudado</h1>
+      <p class="hero__sub">Ahora se juega en Uge's Room, con la cuenta de la pandilla: pronósticos, combinadas y la clasificación, que además da Ugenitos. El del Mundial 2026 también está allí, para verlo.</p>
+      <div class="hero__actions"><a class="btn btn--gold" href="https://ugeroom.com/lol#/pickem">Ir al Pick'em de Uge's Room →</a></div>
+    </div>`;
+}
+
 async function viewPickem(rawCode) {
   const year = (await pickemComp()).id;
   await loadShorts();
@@ -2690,7 +2701,7 @@ async function route({ refresh = false } = {}) {
       case 'serie': html = await viewSeries(param, extra, parts[3], parts[4]); break;
       case 'jugador': html = await viewPlayer(param); break;
       case 'evolucion': html = await viewEvolution(); break;
-      case 'pickem': html = await viewPickem(param); break;
+      case 'pickem': html = viewPickemMudado(); break;   // el Pick'em se juega ahora en Uge's Room
       case 'pickem-admin': html = await pkAdmin().view(param, extra); break;
       default: html = await viewHome(opts);
     }
