@@ -36,8 +36,15 @@ jobs:
           # Solo se hace commit si han cambiado datos de verdad
           # (meta.json y .state.json cambian en cada ejecución)
           if ! git status --porcelain --untracked-files=all -- data | grep -v -e 'data/meta.json' -e 'data/.state.json' | grep -q .; then
-            echo "Sin cambios en los datos."
-            exit 0
+            # Aunque no haya datos nuevos, cada 6 horas se guarda meta.json igualmente: así se sabe que la
+            # tarea sigue viva (Uge's Room avisa si pasa más de un día sin moverse) y el repositorio tiene
+            # actividad (GitHub para las tareas programadas de los repositorios que llevan 60 días quietos)
+            ULTIMO=$(git log -1 --format=%ct -- data/meta.json 2>/dev/null || echo 0)
+            if [ $(( $(date +%s) - ${ULTIMO:-0} )) -lt 21600 ]; then
+              echo "Sin cambios en los datos."
+              exit 0
+            fi
+            echo "Sin datos nuevos, pero toca dar señales de vida."
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
